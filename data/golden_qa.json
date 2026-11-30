@@ -1,0 +1,114 @@
+[
+  {
+    "id": "EK-1",
+    "query_type": "exact_keyword",
+    "question": "모델코드 NR-GAMER15-I5-4050-16-512 제품의 RAM 용량과 가격은 얼마인가요?",
+    "ground_truth": "NR-GAMER15-I5-4050-16-512(누리 게이머 15 (I5 · RTX 4050 · 16GB · 512GB))의 RAM은 16GB이고 가격은 1,630,000원입니다.",
+    "reference_product_ids": [
+      "P0013"
+    ]
+  },
+  {
+    "id": "EK-2",
+    "query_type": "exact_keyword",
+    "question": "모델코드 HB-AIR13-R5-4050-32-1T 제품의 RAM 용량과 가격은 얼마인가요?",
+    "ground_truth": "HB-AIR13-R5-4050-32-1T(한빛 에어 13 (R5 · RTX 4050 · 32GB · 1TB))의 RAM은 32GB이고 가격은 1,390,000원입니다.",
+    "reference_product_ids": [
+      "P0257"
+    ]
+  },
+  {
+    "id": "EK-3",
+    "query_type": "exact_keyword",
+    "question": "모델코드 MR-BOOK15-I5-4050-8-2T 제품의 RAM 용량과 가격은 얼마인가요?",
+    "ground_truth": "MR-BOOK15-I5-4050-8-2T(마루북 15 (I5 · RTX 4050 · 8GB · 2TB))의 RAM은 8GB이고 가격은 1,380,000원입니다.",
+    "reference_product_ids": [
+      "P0498"
+    ]
+  },
+  {
+    "id": "EK-4",
+    "query_type": "exact_keyword",
+    "question": "모델코드 MR-STATION-R5-4050-32-512 제품의 RAM 용량과 가격은 얼마인가요?",
+    "ground_truth": "MR-STATION-R5-4050-32-512(마루 스테이션 (R5 · RTX 4050 · 32GB · 512GB))의 RAM은 32GB이고 가격은 1,800,000원입니다.",
+    "reference_product_ids": [
+      "P0742"
+    ]
+  },
+  {
+    "id": "SH-1",
+    "query_type": "single_hop",
+    "question": "누리 슬림 14 중 인텔 코어 i7-14700H, 지포스 RTX 4070, 16GB 메모리, 1TB SSD를 갖춘 모델의 가격은 얼마인가요?",
+    "ground_truth": "해당 구성은 누리 슬림 14 (I7 · RTX 4070 · 16GB · 1TB)(NR-SLIM14-I7-4070-16-1T)이며 가격은 1,960,000원입니다.",
+    "reference_product_ids": [
+      "P0101"
+    ]
+  },
+  {
+    "id": "SH-2",
+    "query_type": "single_hop",
+    "question": "가온 크리에이터 16 중 인텔 코어 i9-14900HX, 지포스 RTX 4060, 8GB 메모리, 512GB SSD를 갖춘 모델의 가격은 얼마인가요?",
+    "ground_truth": "해당 구성은 가온 크리에이터 16 (I9 · RTX 4060 · 8GB · 512GB)(GO-CREATOR16-I9-4060-8-512)이며 가격은 2,560,000원입니다.",
+    "reference_product_ids": [
+      "P0388"
+    ]
+  },
+  {
+    "id": "SH-3",
+    "query_type": "single_hop",
+    "question": "솔빛 울트라 17 중 AMD 라이젠 9 8945HX, 지포스 RTX 4060, 16GB 메모리, 2TB SSD를 갖춘 모델의 가격은 얼마인가요?",
+    "ground_truth": "해당 구성은 솔빛 울트라 17 (R9 · RTX 4060 · 16GB · 2TB)(SB-ULTRA17-R9-4060-16-2T)이며 가격은 3,210,000원입니다.",
+    "reference_product_ids": [
+      "P0633"
+    ]
+  },
+  {
+    "id": "SH-4",
+    "query_type": "single_hop",
+    "question": "한빛 큐브 중 AMD 라이젠 9 8945HX, 지포스 RTX 4060, 32GB 메모리, 2TB SSD를 갖춘 모델의 가격은 얼마인가요?",
+    "ground_truth": "해당 구성은 한빛 큐브 (R9 · RTX 4060 · 32GB · 2TB)(HB-CUBE-R9-4060-32-2T)이며 가격은 1,930,000원입니다.",
+    "reference_product_ids": [
+      "P0915"
+    ]
+  },
+  {
+    "id": "MH-1",
+    "query_type": "multi_hop",
+    "question": "NR-SLIM14-R9-4060-64-512와 NR-SLIM14-R9-4050-64-512 중 그래픽 성능이 더 높은 모델은 무엇이고, 두 모델의 가격 차이는 얼마인가요?",
+    "ground_truth": "그래픽 성능이 더 높은 모델은 NR-SLIM14-R9-4060-64-512(지포스 RTX 4060)이고, 두 모델의 가격 차이는 190,000원입니다.",
+    "reference_product_ids": [
+      "P0151",
+      "P0142"
+    ]
+  },
+  {
+    "id": "MH-2",
+    "query_type": "multi_hop",
+    "question": "GO-BIZ15-R9-4070-64-512와 GO-BIZ15-R9-4060-64-512 중 그래픽 성능이 더 높은 모델은 무엇이고, 두 모델의 가격 차이는 얼마인가요?",
+    "ground_truth": "그래픽 성능이 더 높은 모델은 GO-BIZ15-R9-4070-64-512(지포스 RTX 4070)이고, 두 모델의 가격 차이는 210,000원입니다.",
+    "reference_product_ids": [
+      "P0421",
+      "P0412"
+    ]
+  },
+  {
+    "id": "MH-3",
+    "query_type": "multi_hop",
+    "question": "GO-TOWER-I9-4080-8-512와 GO-TOWER-I9-4060-8-512 중 그래픽 성능이 더 높은 모델은 무엇이고, 두 모델의 가격 차이는 얼마인가요?",
+    "ground_truth": "그래픽 성능이 더 높은 모델은 GO-TOWER-I9-4080-8-512(지포스 RTX 4080)이고, 두 모델의 가격 차이는 710,000원입니다.",
+    "reference_product_ids": [
+      "P0667",
+      "P0649"
+    ]
+  },
+  {
+    "id": "MH-4",
+    "query_type": "multi_hop",
+    "question": "SB-GAMEBOX-I9-4060-32-1T와 SB-GAMEBOX-I9-4050-32-1T 중 그래픽 성능이 더 높은 모델은 무엇이고, 두 모델의 가격 차이는 얼마인가요?",
+    "ground_truth": "그래픽 성능이 더 높은 모델은 SB-GAMEBOX-I9-4060-32-1T(지포스 RTX 4060)이고, 두 모델의 가격 차이는 200,000원입니다.",
+    "reference_product_ids": [
+      "P0881",
+      "P0872"
+    ]
+  }
+]

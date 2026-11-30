@@ -1,0 +1,35 @@
+[project]
+name = "rag-integrated-system"
+version = "0.1.0"
+description = "RAG 통합 시스템 구축 및 정량 평가"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "fastapi>=0.120",
+    "uvicorn>=0.38",
+    "pydantic>=2.12",
+    "python-dotenv>=1.2",
+    "langchain>=1.5",
+    "langchain-core>=1.8",
+    "langchain-openai>=1.8",
+    "langchain-postgres>=0.0.19,<0.1",
+    "langchain-text-splitters>=1.0",
+    "psycopg[binary]>=3.3",
+    "rank-bm25>=0.2.2",
+    "ragas>=0.4.4,<0.5",
+    "datasets>=3.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "httpx>=0.28"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+filterwarnings = [
+    "ignore:Importing .* from 'ragas.metrics' is deprecated:DeprecationWarning",
+    "ignore:`langchain-community` is being sunset:DeprecationWarning",
+]
